@@ -1,5 +1,5 @@
 # Core
-apache-airflow==2.8.1
+apache-airflow==3.2.0b1
 
 # Providers
 apache-airflow-providers-postgres==5.10.0
