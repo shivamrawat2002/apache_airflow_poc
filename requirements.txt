@@ -1,0 +1,19 @@
+# Core
+apache-airflow==2.8.1
+
+# Providers
+apache-airflow-providers-postgres==5.10.0
+apache-airflow-providers-slack==8.5.0
+apache-airflow-providers-http==4.8.0
+apache-airflow-providers-common-sql==1.11.0
+
+# Database
+psycopg2-binary==2.9.9
+SQLAlchemy==1.4.51
+
+# Utilities
+pendulum==2.1.2
+python-dotenv==1.0.1
+
+# Testing
+pytest==7.4.4
